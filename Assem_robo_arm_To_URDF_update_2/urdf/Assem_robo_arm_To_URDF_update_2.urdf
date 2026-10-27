@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Assem_robo_arm_To_URDF_update_2">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.0010834 -1.5212E-09 0.02213"
+        rpy="0 0 0" />
+      <mass
+        value="0.094423" />
+      <inertia
+        ixx="0.00012847"
+        ixy="3.5267E-12"
+        ixz="3.7726E-06"
+        iyy="0.00013455"
+        iyz="-1.106E-12"
+        izz="0.00020507" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="shoulder_link">
+    <inertial>
+      <origin
+        xyz="-0.0076803 -0.0046744 0.018309"
+        rpy="0 0 0" />
+      <mass
+        value="0.08052" />
+      <inertia
+        ixx="8.2751E-05"
+        ixy="-1.6815E-06"
+        ixz="7.4047E-06"
+        iyy="5.9883E-05"
+        iyz="9.68E-06"
+        izz="6.5406E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/shoulder_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/shoulder_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="shoulder_joint"
+    type="revolute">
+    <origin
+      xyz="0 0 0.06"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="shoulder_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="3.142"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="upper_arm_link">
+    <inertial>
+      <origin
+        xyz="-1.4771E-07 0.06 0.001818"
+        rpy="0 0 0" />
+      <mass
+        value="0.064282" />
+      <inertia
+        ixx="0.00010384"
+        ixy="-2.4105E-11"
+        ixz="3.4371E-11"
+        iyy="9.2899E-06"
+        iyz="1.118E-10"
+        izz="0.00010872" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/upper_arm_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/upper_arm_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="upper_arm_joint"
+    type="revolute">
+    <origin
+      xyz="0.002 -0.01391 0.03628"
+      rpy="1.5708 0 1.5708" />
+    <parent
+      link="shoulder_link" />
+    <child
+      link="upper_arm_link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="forearm_link">
+    <inertial>
+      <origin
+        xyz="0.042553 3.2506E-05 -0.011859"
+        rpy="0 0 0" />
+      <mass
+        value="0.045952" />
+      <inertia
+        ixx="8.3989E-06"
+        ixy="-6.8345E-08"
+        ixz="-6.3457E-07"
+        iyy="4.9506E-05"
+        iyz="-3.9033E-10"
+        izz="5.2494E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/forearm_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/forearm_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="forearm_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.12 0"
+      rpy="0 0 0" />
+    <parent
+      link="upper_arm_link" />
+    <child
+      link="forearm_link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="3.142"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="wrist_pitch_link">
+    <inertial>
+      <origin
+        xyz="0.01717 0.005024 -0.0058544"
+        rpy="0 0 0" />
+      <mass
+        value="0.015798" />
+      <inertia
+        ixx="2.4572E-06"
+        ixy="6.8872E-09"
+        ixz="3.8703E-07"
+        iyy="3.6868E-06"
+        iyz="-2.208E-09"
+        izz="4.92E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/wrist_pitch_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/wrist_pitch_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wrist_pitch_joint"
+    type="revolute">
+    <origin
+      xyz="0.09225 -0.0053 -0.0115"
+      rpy="0 0 0" />
+    <parent
+      link="forearm_link" />
+    <child
+      link="wrist_pitch_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0"
+      upper="3.142"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="wrist_roll_link">
+    <inertial>
+      <origin
+        xyz="0.00642710440504257 -0.0248613960330382 0.00420735882017387"
+        rpy="0 0 0" />
+      <mass
+        value="0.0159774848720669" />
+      <inertia
+        ixx="8.96306668598335E-06"
+        ixy="1.33702876657929E-06"
+        ixz="-4.06378546807409E-07"
+        iyy="3.29624289700887E-06"
+        iyz="1.79686546229575E-06"
+        izz="7.21627881091517E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/wrist_roll_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.00784313725490196 0.23921568627451 0.823529411764706 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/wrist_roll_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="wrist_roll_joint"
+    type="revolute">
+    <origin
+      xyz="0.023 0.005 -0.014"
+      rpy="0 0 0" />
+    <parent
+      link="wrist_pitch_link" />
+    <child
+      link="wrist_roll_link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="right_gear_link">
+    <inertial>
+      <origin
+        xyz="0.00050364 -0.005556 -0.005"
+        rpy="0 0 0" />
+      <mass
+        value="0.0064542" />
+      <inertia
+        ixx="9.6605E-07"
+        ixy="-3.0749E-08"
+        ixz="-8.375E-23"
+        iyy="2.7099E-07"
+        iyz="-4.5442E-22"
+        izz="1.1295E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/right_gear_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/right_gear_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_gear_joint"
+    type="revolute">
+    <origin
+      xyz="0.024 -0.037998 0.017898"
+      rpy="0 1.5708 0" />
+    <parent
+      link="wrist_roll_link" />
+    <child
+      link="right_gear_link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="1.047"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="left_gear_link">
+    <inertial>
+      <origin
+        xyz="0.00025786 -0.0055728 -0.005"
+        rpy="0 0 0" />
+      <mass
+        value="0.0064542" />
+      <inertia
+        ixx="9.4486E-07"
+        ixy="1.234E-07"
+        ixz="-7.6579E-23"
+        iyy="2.9219E-07"
+        iyz="-7.4807E-23"
+        izz="1.1295E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/left_gear_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assem_robo_arm_To_URDF_update_2/meshes/left_gear_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_gear_joint"
+    type="revolute">
+    <origin
+      xyz="0.024 -0.037998 -0.0090012"
+      rpy="0 1.5708 0" />
+    <parent
+      link="wrist_roll_link" />
+    <child
+      link="left_gear_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="1.047"
+      effort="10"
+      velocity="1" />
+  </joint>
+</robot>
