@@ -1,0 +1,35 @@
+[0.848s] Invoking command in '/home/oshan/ws_mobile/build/mobile_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/oshan/ws_mobile/build/mobile_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oshan/ws_mobile/install/mobile_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/oshan/ws_mobile/build/mobile_robot/build
+[1.234s] running develop
+[1.489s] Removing /home/oshan/ws_mobile/install/mobile_robot/lib/python3.12/site-packages/mobile-robot.egg-link (link to .)
+[1.524s] Invoked command in '/home/oshan/ws_mobile/build/mobile_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/oshan/ws_mobile/build/mobile_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oshan/ws_mobile/install/mobile_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/oshan/ws_mobile/build/mobile_robot/build
+[1.526s] Invoking command in '/home/oshan/ws_mobile/src/mobile_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/oshan/ws_mobile/build/mobile_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oshan/ws_mobile/install/mobile_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mobile_robot build --build-base /home/oshan/ws_mobile/build/mobile_robot/build install --record /home/oshan/ws_mobile/build/mobile_robot/install.log --install-scripts $base/lib/mobile_robot --single-version-externally-managed install_data --force
+[1.863s] running egg_info
+[1.893s] writing ../../build/mobile_robot/mobile_robot.egg-info/PKG-INFO
+[1.893s] writing dependency_links to ../../build/mobile_robot/mobile_robot.egg-info/dependency_links.txt
+[1.894s] writing requirements to ../../build/mobile_robot/mobile_robot.egg-info/requires.txt
+[1.894s] writing top-level names to ../../build/mobile_robot/mobile_robot.egg-info/top_level.txt
+[1.956s] reading manifest file '../../build/mobile_robot/mobile_robot.egg-info/SOURCES.txt'
+[1.957s] writing manifest file '../../build/mobile_robot/mobile_robot.egg-info/SOURCES.txt'
+[1.957s] running build
+[1.957s] running build_py
+[1.958s] creating /home/oshan/ws_mobile/build/mobile_robot/build
+[1.958s] creating /home/oshan/ws_mobile/build/mobile_robot/build/lib
+[1.958s] creating /home/oshan/ws_mobile/build/mobile_robot/build/lib/mobile_robot
+[1.958s] copying mobile_robot/__init__.py -> /home/oshan/ws_mobile/build/mobile_robot/build/lib/mobile_robot
+[1.958s] running install
+[1.970s] running install_lib
+[2.004s] creating /home/oshan/ws_mobile/install/mobile_robot/lib/python3.12/site-packages/mobile_robot
+[2.004s] copying /home/oshan/ws_mobile/build/mobile_robot/build/lib/mobile_robot/__init__.py -> /home/oshan/ws_mobile/install/mobile_robot/lib/python3.12/site-packages/mobile_robot
+[2.005s] byte-compiling /home/oshan/ws_mobile/install/mobile_robot/lib/python3.12/site-packages/mobile_robot/__init__.py to __init__.cpython-312.pyc
+[2.005s] running install_data
+[2.005s] copying resource/mobile_robot -> /home/oshan/ws_mobile/install/mobile_robot/share/ament_index/resource_index/packages
+[2.005s] copying package.xml -> /home/oshan/ws_mobile/install/mobile_robot/share/mobile_robot
+[2.005s] copying launch/gazebo_model.launch.py -> /home/oshan/ws_mobile/install/mobile_robot/share/mobile_robot/launch
+[2.006s] copying model/robot_xacro -> /home/oshan/ws_mobile/install/mobile_robot/share/mobile_robot/model
+[2.006s] copying parameters/bridge_parameters.yaml -> /home/oshan/ws_mobile/install/mobile_robot/share/mobile_robot/parameters
+[2.006s] copying worlds/empty.sdf -> /home/oshan/ws_mobile/install/mobile_robot/share/mobile_robot/worlds
+[2.006s] running install_egg_info
+[2.039s] Copying ../../build/mobile_robot/mobile_robot.egg-info to /home/oshan/ws_mobile/install/mobile_robot/lib/python3.12/site-packages/mobile_robot-0.0.0-py3.12.egg-info
+[2.040s] running install_scripts
+[2.214s] writing list of installed files to '/home/oshan/ws_mobile/build/mobile_robot/install.log'
+[2.251s] Invoked command in '/home/oshan/ws_mobile/src/mobile_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/oshan/ws_mobile/build/mobile_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oshan/ws_mobile/install/mobile_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mobile_robot build --build-base /home/oshan/ws_mobile/build/mobile_robot/build install --record /home/oshan/ws_mobile/build/mobile_robot/install.log --install-scripts $base/lib/mobile_robot --single-version-externally-managed install_data --force

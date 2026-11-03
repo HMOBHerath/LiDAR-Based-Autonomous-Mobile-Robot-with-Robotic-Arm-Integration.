@@ -1,0 +1,55 @@
+[0.039s] Invoking command in '/home/oshan/robot_arm_ws/build/robot_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/oshan/robot_arm_ws/src/robot_arm_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/oshan/robot_arm_ws/install/robot_arm_description
+[0.452s] -- The C compiler identification is GNU 13.3.0
+[0.792s] -- The CXX compiler identification is GNU 13.3.0
+[0.856s] -- Detecting C compiler ABI info
+[1.177s] -- Detecting C compiler ABI info - done
+[1.219s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.221s] -- Detecting C compile features
+[1.223s] -- Detecting C compile features - done
+[1.255s] -- Detecting CXX compiler ABI info
+[1.589s] -- Detecting CXX compiler ABI info - done
+[1.631s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.632s] -- Detecting CXX compile features
+[1.634s] -- Detecting CXX compile features - done
+[1.701s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.287s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.593s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.187s] -- Configuring done (3.1s)
+[3.198s] -- Generating done (0.0s)
+[3.204s] -- Build files have been written to: /home/oshan/robot_arm_ws/build/robot_arm_description
+[3.222s] Invoked command in '/home/oshan/robot_arm_ws/build/robot_arm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/oshan/robot_arm_ws/src/robot_arm_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/oshan/robot_arm_ws/install/robot_arm_description
+[3.227s] Invoking command in '/home/oshan/robot_arm_ws/build/robot_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oshan/robot_arm_ws/build/robot_arm_description -- -j8 -l8
+[3.369s] Invoked command in '/home/oshan/robot_arm_ws/build/robot_arm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oshan/robot_arm_ws/build/robot_arm_description -- -j8 -l8
+[3.405s] Invoking command in '/home/oshan/robot_arm_ws/build/robot_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/oshan/robot_arm_ws/build/robot_arm_description
+[3.434s] -- Install configuration: ""
+[3.436s] -- Execute custom install script
+[3.438s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/urdf/robot_arm.urdf
+[3.472s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/meshes/base_link.STL
+[3.504s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/meshes/forearm_link.STL
+[3.537s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/meshes/left_gear_link.STL
+[3.569s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/meshes/right_gear_link.STL
+[3.602s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/meshes/shoulder_link.STL
+[3.634s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/meshes/upper_arm_link.STL
+[3.667s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/meshes/wrist_pitch_link.STL
+[3.699s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/meshes/wrist_roll_link.STL
+[3.732s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/launch/display.launch.py
+[3.765s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/launch/gazebo.launch.py
+[3.799s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/rviz/robot_arm.rviz
+[3.832s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/config/controllers.yaml
+[3.865s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/worlds/robot_arm_world.sdf
+[3.898s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/ament_index/resource_index/package_run_dependencies/robot_arm_description
+[3.931s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/ament_index/resource_index/parent_prefix_path/robot_arm_description
+[3.964s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/environment/ament_prefix_path.sh
+[3.996s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/environment/ament_prefix_path.dsv
+[4.029s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/environment/path.sh
+[4.062s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/environment/path.dsv
+[4.094s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/local_setup.bash
+[4.127s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/local_setup.sh
+[4.160s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/local_setup.zsh
+[4.193s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/local_setup.dsv
+[4.226s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/package.dsv
+[4.258s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/ament_index/resource_index/packages/robot_arm_description
+[4.291s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/cmake/robot_arm_descriptionConfig.cmake
+[4.324s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/cmake/robot_arm_descriptionConfig-version.cmake
+[4.357s] -- Symlinking: /home/oshan/robot_arm_ws/install/robot_arm_description/share/robot_arm_description/package.xml
+[4.396s] Invoked command in '/home/oshan/robot_arm_ws/build/robot_arm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/oshan/robot_arm_ws/build/robot_arm_description
